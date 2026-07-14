@@ -1,0 +1,24 @@
+{
+  "appId": "com.taskly.app",
+  "appName": "Taskly Pro",
+  "webDir": "www",
+  "backgroundColor": "#0f0e17",
+  "android": {
+    "backgroundColor": "#0f0e17",
+    "allowMixedContent": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#0f0e17",
+      "showSpinner": false,
+      "androidSplashResourceName": "splash",
+      "splashFullScreen": true,
+      "splashImmersive": true
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_taskly",
+      "iconColor": "#6c63ff"
+    }
+  }
+}
